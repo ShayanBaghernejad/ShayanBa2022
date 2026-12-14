@@ -1,85 +1,119 @@
-<!-- Profile README: Shayan Baghernejad -->
-
 <div align="center">
 
-# Shayan Baghernejad
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,45:312E81,100:0891B2&text=Shayan%20Baghernejad&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20%7C%20Machine%20Learning%20%7C%20AI&descSize=16&descAlignY=58&animation=fadeIn" />
 
-### Computer Science Graduate · Machine Learning & AI · Applied Research
+<a href="https://github.com/ShayanBaghernejad">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Turning+data+into+meaningful+insights;Exploring+Machine+Learning+%26+AI;Building%2C+experimenting%2C+and+learning" alt="Typing introduction" />
+</a>
 
-*Building practical machine-learning systems and exploring how intelligent methods can make software more reliable.*
+<br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-ShayanBaghernejad-181717?style=flat&logo=github)](https://github.com/ShayanBaghernejad)
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
-[![Machine Learning](https://img.shields.io/badge/Focus-Machine%20Learning-2563EB?style=flat)](#research-interests)
-[![AI](https://img.shields.io/badge/Focus-Artificial%20Intelligence-7C3AED?style=flat)](#research-interests)
+<img src="https://komarev.com/ghpvc/?username=ShayanBaghernejad&style=for-the-badge&color=0e7490&label=PROFILE+VIEWS" alt="Profile views" />
 
 </div>
 
 ---
 
-## About
+## 01 &nbsp; About me
 
-I am a Computer Science graduate from **Shiraz University** with a strong interest in machine learning, artificial intelligence, and data-driven software engineering.
+I'm **Shayan**, a Computer Science graduate from **Shiraz University**, interested in the ideas and engineering behind intelligent systems.
 
-My work sits at the intersection of **applied machine learning and software reliability**. I enjoy taking a concrete problem, understanding its data and constraints, and developing models that can be evaluated carefully—not just models that look impressive on paper.
+I enjoy working where **machine learning, data, and software engineering** meet — understanding a problem, experimenting with possible solutions, and evaluating what actually works.
 
-- 🎓 **B.Sc. in Computer Science** — Shiraz University
-- 🧠 **Current focus:** Machine learning, AI, data science, and intelligent software systems
-- 🧪 **Hands-on work:** Time-series forecasting, machine-learning pipelines
-- 🐍 **Primary language:** Python
+- 🎓 B.Sc. in Computer Science — Shiraz University
+- 🧠 Interested in Machine Learning, Artificial Intelligence, and Data Science
+- 🛠️ Primarily working with Python and machine-learning tools
+- 🔍 Curious about intelligent software, model evaluation, and data-driven problem solving
 
-## Research interests
+## 02 &nbsp; Areas I explore
 
-- Applied machine learning and model evaluation
-- AI for software engineering and software security
-- Function-level vulnerability detection
-- Time-series analysis and forecasting
-- Data science and intelligent systems
+<div align="center">
+<table>
+<tr>
+<td align="center" width="33%">
+<br/>
+<img src="https://img.icons8.com/fluency/48/artificial-intelligence.png" width="38" alt="AI"/>
+<br/><b>Machine Learning</b>
+<br/><sub>Model development · Evaluation</sub>
+<br/><br/>
+</td>
+<td align="center" width="33%">
+<br/>
+<img src="https://img.icons8.com/fluency/48/combo-chart.png" width="38" alt="Data science"/>
+<br/><b>Data Science</b>
+<br/><sub>Data analysis · Time series</sub>
+<br/><br/>
+</td>
+<td align="center" width="33%">
+<br/>
+<img src="https://img.icons8.com/fluency/48/code.png" width="38" alt="Software engineering"/>
+<br/><b>AI & Software</b>
+<br/><sub>Intelligent systems · Reliability</sub>
+<br/><br/>
+</td>
+</tr>
+</table>
+</div>
 
-## Selected experience
+## 03 &nbsp; Things I've worked on
 
-### Time-series prediction
+<details>
+<summary><b>▸ Machine learning for software analysis</b></summary>
+<br/>
+Exploring machine-learning approaches to analyze source code and identify software vulnerabilities, with an emphasis on practical models, class imbalance, and meaningful evaluation.
+</details>
 
-Built an individual B.Sc. project focused on stock-market prediction using an LSTM-based model, gaining practical experience with sequential data and neural-network workflows.
+<details>
+<summary><b>▸ Time-series forecasting</b></summary>
+<br/>
+Developed an individual undergraduate project using LSTM networks for stock-market prediction, gaining hands-on experience with sequential data and neural networks.
+</details>
 
-### Teaching assistance
+<details>
+<summary><b>▸ Teaching assistance</b></summary>
+<br/>
+Teaching-assistant experience in Artificial Intelligence, Computer Graphics, Object-Oriented Programming (Java), and Discrete Mathematics.
+</details>
 
-Supported undergraduate courses in **Artificial Intelligence, Computer Graphics, Object-Oriented Programming (Java), and Discrete Mathematics**.
+## 04 &nbsp; Tech stack
 
-## Technical toolkit
+<div align="center">
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+<img src="https://skillicons.dev/icons?i=python,java,c&theme=dark" alt="Python, Java, C" />
 
 **Machine learning & data**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark" alt="TensorFlow, PyTorch, scikit-learn" />
 
 **Tools & platforms**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+<img src="https://skillicons.dev/icons?i=git,github,linux,postgres,matlab&theme=dark" alt="Git, GitHub, Linux, PostgreSQL, MATLAB" />
 
-## GitHub activity
+</div>
+
+## 05 &nbsp; GitHub at a glance
 
 <div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShayanBaghernejad&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub contribution statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShayanBaghernejad&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
-
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ShayanBaghernejad&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9" alt="GitHub statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShayanBaghernejad&layout=compact&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9" alt="Most used languages"/>
+<br/>
+<img width="75%" src="https://streak-stats.demolab.com?user=ShayanBaghernejad&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" alt="GitHub contribution streak"/>
 </div>
 
 ---
 
 <div align="center">
 
-**Interested in research, thoughtful collaboration, and building useful AI systems.**
+### Always curious. Always building.
+
+*Interested in thoughtful collaboration and ideas that turn into useful technology.*
+
+<a href="https://github.com/ShayanBaghernejad?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore%20my%20repositories-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+</a>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,100:0F172A&height=100&section=footer" />
 
 </div>
