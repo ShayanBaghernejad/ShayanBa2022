@@ -1,21 +1,90 @@
-<h1 align="center">Hi 👋, I'm Shayan Baghernejad</h1>
-<h3 align="center">A rookie in coding</h3>
+<!-- Profile README: Shayan Baghernejad -->
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=shayanba2022&label=Profile%20views&color=0e75b6&style=flat" alt="shayanba2022" /> </p>
+<div align="center">
 
-- 🌱 I’m currently learning **Machine Learning , AI and Swift programming**
+# Shayan Baghernejad
 
-- 💬 Ask me about **Python**
+### Computer Science Graduate · Machine Learning & AI · Applied Research
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+*Building practical machine-learning systems and exploring how intelligent methods can make software more reliable.*
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.djangoproject.com/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://developer.apple.com/swift/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/swift/swift-original.svg" alt="swift" width="40" height="40"/> </a> </p>
+[![GitHub](https://img.shields.io/badge/GitHub-ShayanBaghernejad-181717?style=flat&logo=github)](https://github.com/ShayanBaghernejad)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![Machine Learning](https://img.shields.io/badge/Focus-Machine%20Learning-2563EB?style=flat)](#research-interests)
+[![AI](https://img.shields.io/badge/Focus-Artificial%20Intelligence-7C3AED?style=flat)](#research-interests)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=shayanba2022&show_icons=true&locale=en&layout=compact" alt="shayanba2022" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=shayanba2022&show_icons=true&locale=en" alt="shayanba2022" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=shayanba2022&" alt="shayanba2022" /></p>
+## About
+
+I am a Computer Science graduate from **Shiraz University** with a strong interest in machine learning, artificial intelligence, and data-driven software engineering.
+
+My work sits at the intersection of **applied machine learning and software reliability**. I enjoy taking a concrete problem, understanding its data and constraints, and developing models that can be evaluated carefully—not just models that look impressive on paper.
+
+- 🎓 **B.Sc. in Computer Science** — Shiraz University
+- 🧠 **Current focus:** Machine learning, AI, data science, and intelligent software systems
+- 🔬 **Research:** A manuscript on function-level vulnerability detection in C/C++ is currently under review
+- 🧪 **Hands-on work:** Time-series forecasting, machine-learning pipelines, and software vulnerability detection
+- 🐍 **Primary language:** Python
+
+## Research interests
+
+- Applied machine learning and model evaluation
+- AI for software engineering and software security
+- Function-level vulnerability detection
+- Time-series analysis and forecasting
+- Data science and intelligent systems
+
+## Selected experience
+
+### Function-level vulnerability detection
+
+Developing a machine-learning approach to identify potentially vulnerable C/C++ functions. The work explores lightweight text representations and ensemble learning, with particular attention to class imbalance and the trade-offs between precision and recall.
+
+### Time-series prediction
+
+Built an individual B.Sc. project focused on stock-market prediction using an LSTM-based model, gaining practical experience with sequential data and neural-network workflows.
+
+### Teaching assistance
+
+Supported undergraduate courses in **Artificial Intelligence, Computer Graphics, Object-Oriented Programming (Java), and Discrete Mathematics**.
+
+## Technical toolkit
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+
+**Machine learning & data**
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+
+**Tools & platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
+
+## GitHub activity
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ShayanBaghernejad&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="GitHub contribution statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ShayanBaghernejad&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
+
+</div>
+
+---
+
+<div align="center">
+
+**Interested in research, thoughtful collaboration, and building useful AI systems.**
+
+</div>
