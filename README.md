@@ -25,8 +25,7 @@ My work sits at the intersection of **applied machine learning and software reli
 
 - 🎓 **B.Sc. in Computer Science** — Shiraz University
 - 🧠 **Current focus:** Machine learning, AI, data science, and intelligent software systems
-- 🔬 **Research:** A manuscript on function-level vulnerability detection in C/C++ is currently under review
-- 🧪 **Hands-on work:** Time-series forecasting, machine-learning pipelines, and software vulnerability detection
+- 🧪 **Hands-on work:** Time-series forecasting, machine-learning pipelines
 - 🐍 **Primary language:** Python
 
 ## Research interests
@@ -38,10 +37,6 @@ My work sits at the intersection of **applied machine learning and software reli
 - Data science and intelligent systems
 
 ## Selected experience
-
-### Function-level vulnerability detection
-
-Developing a machine-learning approach to identify potentially vulnerable C/C++ functions. The work explores lightweight text representations and ensemble learning, with particular attention to class imbalance and the trade-offs between precision and recall.
 
 ### Time-series prediction
 
